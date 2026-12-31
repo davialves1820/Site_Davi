@@ -269,44 +269,6 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
   },
 ]
 
-export const PROJECTS = [
-  {
-    name: 'Algoritmos de Otimização (TSP)',
-    desc: 'Solução para o Problema do Caixeiro Viajante aplicada à cidade de João Pessoa. Implementa e compara múltiplos algoritmos heurísticos com visualização de rotas no mapa real.',
-    stack: ['Python', 'Algoritmos', 'Grafos'],
-    url: 'https://github.com/davialves1820/Algoritmos-de-otimizacao',
-    live: false,
-  },
-  {
-    name: 'Backend Node',
-    desc: 'API RESTful modular em Node.js com autenticação JWT, CRUD completo, validações e documentação. Base de referência para projetos full stack.',
-    stack: ['Node.js', 'JavaScript', 'REST', 'JWT'],
-    url: 'https://github.com/davialves1820/BackendNode',
-    live: false,
-  },
-  {
-    name: 'LeetCode Answers',
-    desc: 'Coleção de soluções para problemas do LeetCode em C++, com foco em complexidade temporal e espacial ótima. Algoritmos clássicos e estruturas de dados.',
-    stack: ['C++', 'Algoritmos', 'DSA'],
-    url: 'https://github.com/davialves1820/LeetCode-Answers',
-    live: false,
-  },
-  {
-    name: 'Jantar dos Filósofos',
-    desc: 'Implementação clássica do problema de concorrência em C, com semáforos e mutexes para demonstrar conceitos de sistemas operacionais.',
-    stack: ['C', 'Concorrência', 'SO'],
-    url: 'https://github.com/davialves1820/Jantar-dos-Filosofos',
-    live: false,
-  },
-  {
-    name: 'Algoritmos de Ordenação',
-    desc: 'Benchmark comparativo de algoritmos de ordenação — Bubble, Merge, Quick, Heap — com análise de performance em diferentes tipos de entrada.',
-    stack: ['C', 'Algoritmos', 'Benchmark'],
-    url: 'https://github.com/davialves1820/Algoritmos-de-Ordenacao',
-    live: false,
-  },
-]
-
 export const EDUCATION = {
   degree: 'Ciência da Computação',
   school: 'Universidade Federal da Paraíba (UFPB)',
