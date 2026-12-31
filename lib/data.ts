@@ -79,7 +79,6 @@ export const EXPERIENCES: Experience[] = [
       'Construo dashboards e pipelines de métricas no Grafana para dar visibilidade em tempo real ao desempenho da infraestrutura.',
       'Padronizo o versionamento e a documentação técnica dos serviços internos, reduzindo o tempo de troubleshooting da equipe.',
       'Contribuo com a modernização de infraestrutura pública, containerizando serviços legados com Docker.',
-      '[MÉTRICA: nº de sistemas monitorados / redução de tempo de resposta a incidentes]',
     ],
   },
   {
@@ -93,7 +92,6 @@ export const EXPERIENCES: Experience[] = [
       'Desenvolvo features full stack (Python + React) para as ferramentas internas do laboratório usadas nesses estudos.',
       'Escrevo relatórios técnicos e documentação de experimentos para publicação e transferência de conhecimento ao setor público.',
       'Automatizo a geração de relatórios de desempenho a partir dos dados coletados em produção.',
-      '[MÉTRICA: nº de sistemas públicos modernizados / experimentos conduzidos]',
     ],
   },
   {
