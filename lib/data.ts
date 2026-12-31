@@ -355,14 +355,6 @@ export const CURRENT_VIBE = {
   sport: 'Musculação 🏋️',
 }
 
-// Números em destaque (contam quando aparecem na tela)
-export const HIGHLIGHTS = [
-  { value: 70, suffix: '+', label: 'projetos catalogados no Connecta Hub' },
-  { value: 64, suffix: '', label: 'bairros no Raio-X de João Pessoa' },
-  { value: 3, suffix: 'º', label: 'lugar na OPI 2025' },
-  { value: EDUCATION.progress, suffix: '%', label: 'do curso concluído' },
-]
-
 export const MOMENTS = [
   { src: '/Davi.jpeg', title: '3º lugar na OPI 2025', meta: 'Olimpíada Paraibana de Informática' },
   { src: '/prog-competitiva.jpeg', title: 'Programação competitiva', meta: 'Cada balão é um problema resolvido' },

@@ -12,7 +12,6 @@ import Background from '@/components/Background'
 import SmoothScroll from '@/components/SmoothScroll'
 import Marquee from '@/components/Marquee'
 import ScrollProgress from '@/components/ScrollProgress'
-import Highlights from '@/components/Highlights'
 import Moments from '@/components/Moments'
 
 const TICKER = 'FULL STACK DEVELOPER — JOÃO PESSOA, PB — LAVID — VLIBRAS — UFPB — CONNECTA CI —  '
@@ -28,7 +27,6 @@ export default function Home() {
       <main>
         <Hero />
         <Marquee text={TICKER} />
-        <Highlights />
         <About />
         <Moments />
         <Skills />
