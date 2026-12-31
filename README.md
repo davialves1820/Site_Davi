@@ -82,7 +82,7 @@ Lá você encontrará objetos exportados para:
 | Canal | Link |
 | :--- | :--- |
 | **Email** | [davialvesr18@gmail.com](mailto:davialvesr18@gmail.com) |
-| **LinkedIn** | [in/davi-rodrigues1820](https://www.linkedin.com/in/davi-rodrigues1820/) |
+| **LinkedIn** | [in/davi-rodrigues-36750b2a5](https://www.linkedin.com/in/davi-rodrigues-36750b2a5) |
 | **GitHub** | [@davialves1820](https://github.com/davialves1820) |
 
 ---

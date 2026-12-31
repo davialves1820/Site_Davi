@@ -107,7 +107,7 @@ export default function Hero() {
       </div>
 
       {/* Portrait mobile — em fluxo normal, logo abaixo do nome e acima do meta row */}
-      <div className="container-editorial relative flex justify-end sm:hidden mb-6" style={{ zIndex: 2 }}>
+      <div className="container-editorial relative w-full flex justify-end sm:hidden mb-6" style={{ zIndex: 2 }}>
         <div
           className="overflow-hidden"
           style={{
@@ -132,9 +132,10 @@ export default function Hero() {
 
       {/* Bottom meta row */}
       <div
-        className="container-editorial relative flex items-end"
+        className="relative w-full flex items-end"
         style={{
           zIndex: 2,
+          paddingInline: 'clamp(1.5rem, 5vw, 5rem)',
           opacity: visible ? 1 : 0,
           transition: 'opacity 1s ease 0.7s',
         }}
@@ -146,8 +147,8 @@ export default function Hero() {
       </div>
 
       <div
-        className="container-editorial mt-8"
-        style={{ zIndex: 2, opacity: visible ? 1 : 0, transition: 'opacity 1s ease 0.9s' }}
+        className="w-full mt-8"
+        style={{ zIndex: 2, paddingInline: 'clamp(1.5rem, 5vw, 5rem)', opacity: visible ? 1 : 0, transition: 'opacity 1s ease 0.9s' }}
       >
         <div className="divider" />
       </div>
