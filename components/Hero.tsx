@@ -3,6 +3,8 @@ import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import { PERSONAL } from '@/lib/data'
 import daviPortrait from '@/public/Davi.jpeg'
+import RotatingWords from '@/components/RotatingWords'
+import Magnetic from '@/components/Magnetic'
 
 export default function Hero() {
   const [visible, setVisible] = useState(false)
@@ -27,14 +29,14 @@ export default function Hero() {
     >
       {/* Giant split name */}
       <div
-        className="absolute inset-0 flex flex-col justify-center pointer-events-none select-none"
-        style={{ opacity: fadeOut }}
+        className="relative flex-1 flex flex-col justify-center pointer-events-none select-none"
+        style={{ opacity: fadeOut, paddingTop: '6rem', paddingBottom: '1.5rem' }}
         aria-hidden
       >
         <div
           className="display-italic overflow-hidden"
           style={{
-            fontSize: 'clamp(5.5rem, 19vw, 21rem)',
+            fontSize: 'clamp(5.5rem, min(19vw, 27vh), 21rem)',
             lineHeight: 0.86,
             paddingLeft: 'clamp(1.5rem, 5vw, 5rem)',
             color: 'var(--text)',
@@ -59,7 +61,7 @@ export default function Hero() {
         <div
           className="display-italic overflow-hidden"
           style={{
-            fontSize: 'clamp(5.5rem, 19vw, 21rem)',
+            fontSize: 'clamp(5.5rem, min(19vw, 27vh), 21rem)',
             lineHeight: 0.86,
             paddingLeft: 'clamp(1.5rem, 5vw, 5rem)',
             color: 'var(--accent)',
@@ -143,6 +145,19 @@ export default function Hero() {
         <div>
           <p className="label mb-2">{PERSONAL.role}</p>
           <p className="label" style={{ color: 'var(--text-dim)' }}>João Pessoa, Paraíba · UFPB</p>
+          <p className="mt-5" style={{ fontSize: '1rem', color: 'var(--text-muted)' }}>
+            Construo <RotatingWords words={PERSONAL.roles} />
+          </p>
+          <div className="flex flex-wrap gap-3 mt-5">
+            <Magnetic strength={0.3}>
+              <a href="#projects" className="label btn btn-solid">Ver projetos ↓</a>
+            </Magnetic>
+            <Magnetic strength={0.3}>
+              <a href={PERSONAL.portfolio3d} target="_blank" rel="noopener noreferrer" className="label btn">
+                Explorar em 3D ↗
+              </a>
+            </Magnetic>
+          </div>
         </div>
       </div>
 

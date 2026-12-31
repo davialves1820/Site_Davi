@@ -68,13 +68,13 @@ export default function Education() {
               <div className="mt-6">
                 <div className="flex justify-between mb-2">
                   <span className="label">Progresso do curso</span>
-                  <span className="mono" style={{ color: 'var(--accent)', fontSize: '0.7rem' }}>89%</span>
+                  <span className="mono" style={{ color: 'var(--accent)', fontSize: '0.7rem' }}>{EDUCATION.progress}%</span>
                 </div>
                 <div style={{ height: '2px', background: 'var(--border)' }}>
                   <div
                     style={{
                       height: '100%',
-                      width: visible ? '89%' : '0%',
+                      width: visible ? `${EDUCATION.progress}%` : '0%',
                       background: 'var(--accent)',
                       transition: 'width 1.2s cubic-bezier(0.16,1,0.3,1) 0.5s',
                     }}

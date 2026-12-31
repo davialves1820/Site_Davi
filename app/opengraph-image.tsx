@@ -28,7 +28,7 @@ export default async function OgImage() {
           Davi <span style={{ color: '#6C5CE7', marginLeft: 24 }}>Alves</span>
         </div>
         <div style={{ display: 'flex', fontSize: 30, color: '#6B6760', marginTop: 24 }}>
-          João Pessoa, Paraíba · CODATA · LAVID · UFPB
+          João Pessoa, Paraíba · LAVID · Connecta CI · UFPB
         </div>
       </div>
     ),

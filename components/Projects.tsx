@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { PROJECTS, SHOWCASE_PROJECTS, ShowcaseProject } from '@/lib/data'
+import TiltCard from '@/components/TiltCard'
 
 export default function Projects() {
   const ref = useRef<HTMLDivElement>(null)
@@ -206,7 +207,9 @@ function ProjectsCarousel({ visible }: { visible: boolean }) {
               data-index={i}
               style={{ scrollSnapAlign: 'start', flex: '0 0 min(85vw, 460px)' }}
             >
-              <ProjectCard project={project} index={i} visible={visible} />
+              <TiltCard>
+                <ProjectCard project={project} index={i} visible={visible} />
+              </TiltCard>
             </div>
           ))}
         </div>
@@ -253,11 +256,12 @@ function ProjectCard({
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="flex flex-col"
+      className="flex flex-col h-full"
       style={{
+        background: 'var(--bg)',
         border: '1px solid var(--border-md)',
         opacity: visible ? 1 : 0,
-        transform: visible ? (hovered ? 'translateY(-6px)' : 'translateY(0)') : 'translateY(24px)',
+        transform: visible ? 'translateY(0)' : 'translateY(24px)',
         boxShadow: hovered ? '0 20px 40px rgba(13,13,13,0.10)' : '0 0px 0px rgba(13,13,13,0)',
         transition: `opacity 0.8s ease ${0.15 + index * 0.08}s, transform 0.5s cubic-bezier(0.16,1,0.3,1), box-shadow 0.5s ease`,
       }}

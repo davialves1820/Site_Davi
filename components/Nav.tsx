@@ -15,6 +15,18 @@ export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
+  const [active, setActive] = useState('')
+
+  // Marca no menu a seção que está no meio da tela
+  useEffect(() => {
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) setActive(`#${e.target.id}`) }),
+      { rootMargin: '-45% 0px -50% 0px' }
+    )
+    document.querySelectorAll('main section[id]').forEach(el => obs.observe(el))
+    return () => obs.disconnect()
+  }, [])
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60)
     window.addEventListener('scroll', onScroll)
@@ -41,7 +53,8 @@ export default function Nav() {
             <li key={href}>
               <a
                 href={href}
-                className="label no-underline transition-colors duration-300"
+                className={`label nav-link no-underline transition-colors duration-300${active === href ? ' active' : ''}`}
+                aria-current={active === href ? 'true' : undefined}
                 style={{ color: 'var(--text-muted)' }}
                 onMouseEnter={e => (e.currentTarget as HTMLElement).style.color = 'var(--text)'}
                 onMouseLeave={e => (e.currentTarget as HTMLElement).style.color = 'var(--text-muted)'}
