@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { EXPERIENCES } from '@/lib/data'
 import RevealLine from '@/components/RevealLine'
+import Timeline from '@/components/Timeline'
 
 export default function Experience() {
   const ref = useRef<HTMLDivElement>(null)
@@ -40,11 +41,11 @@ export default function Experience() {
               </RevealLine>
             </h2>
 
-            <div>
+            <Timeline>
               {EXPERIENCES.map((exp, i) => (
                 <ExperienceRow key={i} exp={exp} index={i} visible={visible} />
               ))}
-            </div>
+            </Timeline>
           </div>
         </div>
       </div>

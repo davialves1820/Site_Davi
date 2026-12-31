@@ -10,11 +10,15 @@ export const PERSONAL = {
   github: 'https://github.com/davialves1820',
   linkedin: 'https://www.linkedin.com/in/davi-rodrigues-36750b2a5',
   resume: '/Davi_Alves_CV.pdf',
+  portfolio3d: 'https://portifolio3d-sigma.vercel.app/',
+  roles: ['aplicações web', 'observabilidade', 'APIs REST', 'produtos com propósito'],
   aboutHeadline: ['Full Stack, construindo', 'sistemas para o mundo real.'],
   bio: [
-    'Atuo em três frentes ao mesmo tempo: desenvolvimento de produtos, pesquisa e liderança técnica. Na CODATA e no LAVID, trabalho com observabilidade e performance de sistemas governamentais da Paraíba — pipelines de métricas, monitoramento em produção e modernização de infraestrutura pública. Como co-fundador da Connecta CI, estruturei do zero um grupo de tecnologia na UFPB, definindo processos de engenharia e formando a equipe inicial.',
-    'Minhas áreas de foco são desenvolvimento web, observabilidade, DevOps e programação competitiva — conquistei o 3º lugar na OPI 2025 aplicando raciocínio algorítmico para resolver problemas com eficiência. Gosto de código limpo, sistemas que escalam e soluções que resolvem problemas concretos de pessoas reais.',
-    'Tenho 20 anos e curso Ciência da Computação na UFPB desde 2023. Fora do código, equilibro disciplina e criatividade entre esportes, animes e a fé que orienta minha rotina — princípios que levo também para a forma como construo e lidero.',
+    'Sou o Davi, desenvolvedor full stack e estudante de Ciência da Computação na UFPB desde 2023. Gosto de acompanhar um sistema por inteiro: entender o problema de quem vai usar, construir a interface e a API e, depois, observar como tudo se comporta em produção. Meu trabalho se divide entre desenvolvimento de produto, pesquisa e liderança técnica.',
+    'Hoje, no Laboratório LAVID, da UFPB, atuo na manutenção e na observabilidade dos sistemas ligados ao VLibras, a suíte que traduz automaticamente o português para a Língua Brasileira de Sinais. Antes, na CODATA, desenvolvi em Python pipelines de métricas, monitoramento e relatórios para analisar a performance de sistemas do governo da Paraíba.',
+    'Cofundei a Connecta CI, grupo de tecnologia do Centro de Informática, onde sou Vice-Presidente e ajudo a definir processos de desenvolvimento, revisão de código e entrega. No PET Computação, coordeno a área de mídias, cuido do site e do podcast Além do Ponto e Vírgula. Também já dei aulas de automação e inteligência artificial para quem nunca tinha programado.',
+    'Entre os projetos de que mais gosto estão o Meu Canto Católico, um portal que reúne liturgia, Bíblia e orações, e o Raio-X de João Pessoa, um painel aberto com dados públicos sobre os bairros da cidade. No Aquário e no Buszer, trabalhei em soluções para o dia a dia de quem estuda na UFPB, de oportunidades do Centro de Informática ao rastreamento do ônibus circular.',
+    'Fora do código, tenho 21 anos e a fé católica está no centro da minha vida: ela orienta como eu estudo, trabalho e trato as pessoas. Gosto de esportes, de anime, torço para o Fluminense e tenho na programação competitiva um dos meus hobbies favoritos, que me rendeu o 3º lugar na OPI 2025.',
   ],
   contextPhoto: '/davi-contexto.jpg',
 }
@@ -69,29 +73,14 @@ export interface Experience {
 
 export const EXPERIENCES: Experience[] = [
   {
-    period: 'Mai/2026 — Presente',
-    current: true,
-    role: 'Estagiário Full Stack',
-    company: 'CODATA — Companhia de Processamento de Dados da Paraíba',
-    stack: ['Python', 'Grafana', 'Docker', 'Git'],
-    bullets: [
-      'Monitoro a performance de sistemas governamentais do estado da Paraíba em produção, com foco em observabilidade e disponibilidade.',
-      'Construo dashboards e pipelines de métricas no Grafana para dar visibilidade em tempo real ao desempenho da infraestrutura.',
-      'Padronizo o versionamento e a documentação técnica dos serviços internos, reduzindo o tempo de troubleshooting da equipe.',
-      'Contribuo com a modernização de infraestrutura pública, containerizando serviços legados com Docker.',
-    ],
-  },
-  {
-    period: 'Mai/2026 — Presente',
+    period: 'Fev/2026 — Presente',
     current: true,
     role: 'Desenvolvedor Full Stack',
     company: 'Laboratório LAVID · UFPB',
-    stack: ['Python', 'React', 'Docker', 'Grafana'],
+    stack: ['VLibras', 'Observabilidade', 'Manutenção de sistemas'],
     bullets: [
-      'Participo de pesquisa aplicada em observabilidade, prototipando novas abordagens de coleta e análise de métricas de sistemas governamentais.',
-      'Desenvolvo features full stack (Python + React) para as ferramentas internas do laboratório usadas nesses estudos.',
-      'Escrevo relatórios técnicos e documentação de experimentos para publicação e transferência de conhecimento ao setor público.',
-      'Automatizo a geração de relatórios de desempenho a partir dos dados coletados em produção.',
+      'Manutenção dos sistemas ligados ao VLibras, suíte de tradução automática do português para a Língua Brasileira de Sinais (Libras).',
+      'Atuação na observabilidade desses sistemas, acompanhando o funcionamento e o desempenho dos serviços em produção.',
     ],
   },
   {
@@ -114,9 +103,24 @@ export const EXPERIENCES: Experience[] = [
     company: 'PET Computação · UFPB',
     stack: ['Web Dev', 'Marketing Digital', 'Liderança', 'Podcast'],
     bullets: [
+      'Gerencio o site do PET Computação.',
       'Coordenador da área de mídias e responsável pelo podcast "Além do Ponto e Vírgula", voltado à comunidade de computação da UFPB.',
       'Liderança da equipe de marketing; organização e condução de reuniões com atas e planejamento estratégico.',
       'Atuação nos três pilares universitários: ensino, pesquisa e extensão comunitária.',
+    ],
+  },
+  {
+    period: 'Mai/2026 — Jul/2026',
+    current: false,
+    role: 'Estagiário Full Stack',
+    company: 'CODATA — Companhia de Processamento de Dados da Paraíba',
+    stack: ['Python', 'Métricas', 'Monitoramento', 'Code review'],
+    bullets: [
+      'Desenvolvi soluções full stack em Python para análise de performance de sistemas governamentais.',
+      'Implementei pipelines de coleta, processamento e visualização de métricas de desempenho.',
+      'Integrei ferramentas de monitoramento e geração de relatórios automatizados.',
+      'Apliquei versionamento semântico, revisão de código e documentação técnica.',
+      'Colaborei em soluções para modernizar sistemas da administração pública estadual.',
     ],
   },
   {
@@ -169,6 +173,7 @@ export interface ShowcaseProject {
   mediaType: 'image' | 'video'
   mediaAlt: string
   mediaSrc?: string
+  mediaPosition?: string
   demoUrl?: string
   repoUrl?: string
   credit?: string
@@ -190,6 +195,20 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     demoUrl: 'https://www.meucantocatolico.com.br/',
     repoUrl: 'https://github.com/davialves1820/Meu-Canto-Catolico',
     mediaSrc: '/meu-canto.png',
+  },
+  {
+    slug: 'raio-x-joao-pessoa',
+    name: 'Raio-X de João Pessoa',
+    problem: 'Os dados públicos sobre os bairros de João Pessoa estão espalhados em várias fontes diferentes.',
+    solution: 'Painel aberto sobre os 64 bairros: população, acesso a escolas e unidades de saúde e para onde vai o gasto municipal, com dados do IBGE, INEP, Ministério da Saúde, TCE-PB, Tesouro Nacional e Prefeitura.',
+    result: 'Cada número pode ser rastreado até o arquivo de origem.',
+    stack: ['Python', 'Streamlit', 'GeoPandas', 'Plotly'],
+    mediaType: 'image',
+    mediaAlt: 'Mapa dos bairros de João Pessoa com escolas e unidades de saúde',
+    demoUrl: 'https://raio-x-joao-pesoa.streamlit.app/',
+    repoUrl: 'https://github.com/davialves1820/RaioX-Joao-Pessoa',
+    mediaSrc: '/raio-x-joao-pessoa.jpg',
+    mediaPosition: 'top',
   },
   {
     slug: 'aquario',
@@ -291,7 +310,8 @@ export const PROJECTS = [
 export const EDUCATION = {
   degree: 'Ciência da Computação',
   school: 'Universidade Federal da Paraíba (UFPB)',
-  period: '2023 — 2028',
+  period: '2023 — 2027',
+  progress: 89,
   city: 'João Pessoa, PB',
 }
 
@@ -339,10 +359,9 @@ export const CURRENT_VIBE = {
   sport: 'Musculação 🏋️',
 }
 
-// Stats for the hero section
-export const STATS = [
-  { value: '7+', label: 'Projetos Reais' },
-  { value: '2+', label: 'Anos Dev' },
-  { value: '3°', label: 'OPI 2025' },
-  { value: '5+', label: 'Linguagens' },
+export const MOMENTS = [
+  { src: '/Davi.jpeg', title: '3º lugar na OPI 2025', meta: 'Olimpíada Paraibana de Informática' },
+  { src: '/prog-competitiva.jpeg', title: 'Programação competitiva', meta: 'Cada balão é um problema resolvido' },
+  { src: '/davi-connecta.jpg', title: 'Connecta CI', meta: 'Fundador & Vice-Presidente' },
+  { src: '/enapet.jpeg', title: 'ENEPET 2025', meta: 'Fortaleza · PET Computação' },
 ]

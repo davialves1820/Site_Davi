@@ -11,20 +11,24 @@ import Cursor from '@/components/Cursor'
 import Background from '@/components/Background'
 import SmoothScroll from '@/components/SmoothScroll'
 import Marquee from '@/components/Marquee'
+import ScrollProgress from '@/components/ScrollProgress'
+import Moments from '@/components/Moments'
 
-const TICKER = 'FULL STACK DEVELOPER — JOÃO PESSOA, PB — CODATA — LAVID — UFPB — CONNECTA CI —  '
+const TICKER = 'FULL STACK DEVELOPER — JOÃO PESSOA, PB — LAVID — VLIBRAS — UFPB — CONNECTA CI —  '
 
 export default function Home() {
   return (
     <>
       <SmoothScroll />
       <Cursor />
+      <ScrollProgress />
       <Background />
       <Nav />
       <main>
         <Hero />
         <Marquee text={TICKER} />
         <About />
+        <Moments />
         <Skills />
         <Projects />
         <Experience />
