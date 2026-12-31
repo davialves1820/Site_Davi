@@ -377,7 +377,7 @@ function ProjectMedia({ project, hovered }: { project: ShowcaseProject; hovered:
             alt={project.mediaAlt}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            style={{ objectFit: 'cover', transform: hovered ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.6s cubic-bezier(0.16,1,0.3,1)' }}
+            style={{ objectFit: 'cover', objectPosition: project.mediaPosition, transform: hovered ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.6s cubic-bezier(0.16,1,0.3,1)' }}
           />
         )}
       </div>

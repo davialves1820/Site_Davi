@@ -173,6 +173,7 @@ export interface ShowcaseProject {
   mediaType: 'image' | 'video'
   mediaAlt: string
   mediaSrc?: string
+  mediaPosition?: string
   demoUrl?: string
   repoUrl?: string
   credit?: string
@@ -207,6 +208,7 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     demoUrl: 'https://raio-x-joao-pesoa.streamlit.app/',
     repoUrl: 'https://github.com/davialves1820/RaioX-Joao-Pessoa',
     mediaSrc: '/raio-x-joao-pessoa.jpg',
+    mediaPosition: 'top',
   },
   {
     slug: 'aquario',
