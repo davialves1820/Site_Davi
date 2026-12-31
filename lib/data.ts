@@ -14,9 +14,11 @@ export const PERSONAL = {
   roles: ['aplicações web', 'observabilidade', 'APIs REST', 'produtos com propósito'],
   aboutHeadline: ['Full Stack, construindo', 'sistemas para o mundo real.'],
   bio: [
-    'Atuo entre desenvolvimento de produto, pesquisa e liderança técnica. No LAVID, da UFPB, trabalho na manutenção e na observabilidade dos sistemas ligados ao VLibras, a suíte de tradução automática do português para a Libras. Como cofundador e Vice-Presidente da Connecta CI, ajudo a reunir quem gosta de construir coisas no Centro de Informática.',
-    'Meu foco é desenvolvimento web, observabilidade, DevOps e programação competitiva, um dos meus hobbies favoritos e que me rendeu o 3º lugar na OPI 2025. Gosto de código limpo, sistemas que escalam e soluções que resolvem problemas concretos de pessoas reais.',
-    'Tenho 21 anos e curso Ciência da Computação na UFPB desde 2023. Fora do código: esportes, anime, o Fluminense e a fé católica, que está no centro da minha vida e orienta como eu estudo, trabalho e trato as pessoas.',
+    'Sou o Davi, desenvolvedor full stack e estudante de Ciência da Computação na UFPB desde 2023. Gosto de acompanhar um sistema por inteiro: entender o problema de quem vai usar, construir a interface e a API e, depois, observar como tudo se comporta em produção. Meu trabalho se divide entre desenvolvimento de produto, pesquisa e liderança técnica.',
+    'Hoje, no Laboratório LAVID, da UFPB, atuo na manutenção e na observabilidade dos sistemas ligados ao VLibras, a suíte que traduz automaticamente o português para a Língua Brasileira de Sinais. Antes, na CODATA, desenvolvi em Python pipelines de métricas, monitoramento e relatórios para analisar a performance de sistemas do governo da Paraíba.',
+    'Cofundei a Connecta CI, grupo de tecnologia do Centro de Informática, onde sou Vice-Presidente e ajudo a definir processos de desenvolvimento, revisão de código e entrega. No PET Computação, coordeno a área de mídias, cuido do site e do podcast Além do Ponto e Vírgula. Também já dei aulas de automação e inteligência artificial para quem nunca tinha programado.',
+    'Entre os projetos de que mais gosto estão o Meu Canto Católico, um portal que reúne liturgia, Bíblia e orações, e o Raio-X de João Pessoa, um painel aberto com dados públicos sobre os bairros da cidade. No Aquário e no Buszer, trabalhei em soluções para o dia a dia de quem estuda na UFPB, de oportunidades do Centro de Informática ao rastreamento do ônibus circular.',
+    'Fora do código, tenho 21 anos e a fé católica está no centro da minha vida: ela orienta como eu estudo, trabalho e trato as pessoas. Gosto de esportes, de anime, torço para o Fluminense e tenho na programação competitiva um dos meus hobbies favoritos, que me rendeu o 3º lugar na OPI 2025.',
   ],
   contextPhoto: '/davi-contexto.jpg',
 }
